@@ -1,9 +1,9 @@
 {
   "status": "updated",
-  "date": "2026-12-01",
-  "detail": "updated 2026-12-01 from 178 ETF quotes; history appended",
-  "updatedAt": "2026-12-01T09:49:55.344130+00:00",
+  "date": "2026-12-02",
+  "detail": "updated 2026-12-02 from 178 ETF quotes; history appended",
+  "updatedAt": "2026-12-02T07:47:47.410580+00:00",
   "etfCount": 178,
-  "quoteDate": "2026-12-01",
-  "historyRows": 79415
+  "quoteDate": "2026-12-02",
+  "historyRows": 79593
 }
