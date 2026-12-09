@@ -1,54 +1,36 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "latestReport": {
-    "date": "2026-12-08",
-    "title": "2026-12-08 ETF RPS 日报",
-    "url": "reports/2026-12-08.html?v=trend-decision",
+    "date": "2026-12-09",
+    "title": "2026-12-09 ETF RPS 日报",
+    "url": "reports/2026-12-09.html?v=trend-decision",
     "summary": {
       "mainlines": [
         "半导体",
-        "科创50",
-        "医药"
+        "消费",
+        "红利"
       ],
       "action": "持有为主",
       "position": 90,
       "risk": "低",
       "topName": "科创半导体ETF",
-      "topStreak": 8,
+      "topStreak": 9,
       "shortTermMainlines": [
-        "酒",
-        "黄金",
-        "医药"
+        "黄金"
       ],
       "shortTermMainlineDetails": [
-        {
-          "theme": "酒",
-          "name": "酒ETF",
-          "code": "512690",
-          "rps3": 100.0,
-          "rps5": 100.0,
-          "rps10": 86.0
-        },
         {
           "theme": "黄金",
           "name": "黄金股ETF",
           "code": "517520",
-          "rps3": 98.3,
-          "rps5": 97.2,
-          "rps10": 93.3
-        },
-        {
-          "theme": "医药",
-          "name": "纳指生物科技ETF",
-          "code": "513290",
-          "rps3": 93.3,
-          "rps5": 99.4,
-          "rps10": 92.7
+          "rps3": 100.0,
+          "rps5": 100.0,
+          "rps10": 87.1
         }
       ],
       "weeklyChanges": [
-        "↑ 科创50",
-        "↓ 消费"
+        "↑ 消费 / 红利",
+        "↓ 科创50 / 医药"
       ],
       "weeklyRule": "对比上一个交易日的主线前三方向",
       "mainlineRule": "中期主线按 RPS 20 前 12 的主题聚合",
@@ -57,6 +39,11 @@
     }
   },
   "history": [
+    {
+      "date": "2026-12-09",
+      "title": "2026-12-09 ETF RPS 日报",
+      "url": "reports/2026-12-09.html?v=trend-decision"
+    },
     {
       "date": "2026-12-08",
       "title": "2026-12-08 ETF RPS 日报",
