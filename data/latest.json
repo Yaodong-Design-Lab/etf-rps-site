@@ -1,53 +1,54 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "latestReport": {
-    "date": "2026-12-11",
-    "title": "2026-12-11 ETF RPS 日报",
-    "url": "reports/2026-12-11.html?v=trend-decision",
+    "date": "2026-12-14",
+    "title": "2026-12-14 ETF RPS 日报",
+    "url": "reports/2026-12-14.html?v=trend-decision",
     "summary": {
       "mainlines": [
         "半导体",
-        "消费",
-        "酒"
+        "医药",
+        "科创50"
       ],
       "action": "持有为主",
       "position": 90,
       "risk": "低",
       "topName": "科创半导体ETF",
-      "topStreak": 11,
+      "topStreak": 12,
       "shortTermMainlines": [
         "旅游",
-        "食品饮料",
-        "医药"
+        "医药",
+        "养殖"
       ],
       "shortTermMainlineDetails": [
         {
           "theme": "旅游",
           "name": "旅游ETF",
           "code": "159766",
-          "rps3": 100.0,
+          "rps3": 99.4,
           "rps5": 100.0,
-          "rps10": 97.8
-        },
-        {
-          "theme": "食品饮料",
-          "name": "食品饮料ETF",
-          "code": "515170",
-          "rps3": 98.9,
-          "rps5": 99.4,
-          "rps10": 98.3
+          "rps10": 98.9
         },
         {
           "theme": "医药",
-          "name": "医疗器械ETF",
-          "code": "159883",
-          "rps3": 98.3,
-          "rps5": 96.1,
-          "rps10": 83.7
+          "name": "中药ETF",
+          "code": "560080",
+          "rps3": 97.8,
+          "rps5": 91.6,
+          "rps10": 97.2
+        },
+        {
+          "theme": "养殖",
+          "name": "养殖ETF",
+          "code": "159865",
+          "rps3": 96.1,
+          "rps5": 93.8,
+          "rps10": 95.5
         }
       ],
       "weeklyChanges": [
-        "主线延续"
+        "↑ 医药 / 科创50",
+        "↓ 消费 / 酒"
       ],
       "weeklyRule": "对比上一个交易日的主线前三方向",
       "mainlineRule": "中期主线按 RPS 20 前 12 的主题聚合",
@@ -56,6 +57,11 @@
     }
   },
   "history": [
+    {
+      "date": "2026-12-14",
+      "title": "2026-12-14 ETF RPS 日报",
+      "url": "reports/2026-12-14.html?v=trend-decision"
+    },
     {
       "date": "2026-12-11",
       "title": "2026-12-11 ETF RPS 日报",
@@ -160,21 +166,6 @@
       "date": "2026-11-13",
       "title": "2026-11-13 ETF RPS 日报",
       "url": "reports/2026-11-13.html?v=trend-decision"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "2026-11-12 ETF RPS 日报",
-      "url": "reports/2026-11-12.html?v=trend-decision"
-    },
-    {
-      "date": "2026-11-11",
-      "title": "2026-11-11 ETF RPS 日报",
-      "url": "reports/2026-11-11.html?v=trend-decision"
-    },
-    {
-      "date": "2026-11-10",
-      "title": "2026-11-10 ETF RPS 日报",
-      "url": "reports/2026-11-10.html?v=trend-decision"
     }
   ]
 }
