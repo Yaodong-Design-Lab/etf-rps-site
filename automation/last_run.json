@@ -1,8 +1,8 @@
 {
-  "status": "updated",
+  "status": "refreshed",
   "date": "2026-12-18",
-  "detail": "updated 2026-12-18 from 178 ETF quotes; history appended",
-  "updatedAt": "2026-12-18T09:51:19.550898+00:00",
+  "detail": "refreshed 2026-12-18 from 178 ETF quotes; history unchanged",
+  "updatedAt": "2026-12-18T16:09:16.795471+00:00",
   "etfCount": 178,
   "quoteDate": "2026-12-18",
   "historyRows": 81729
