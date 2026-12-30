@@ -1,53 +1,54 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "latestReport": {
-    "date": "2026-12-29",
-    "title": "2026-12-29 ETF RPS 日报",
-    "url": "reports/2026-12-29.html?v=trend-decision",
+    "date": "2026-12-30",
+    "title": "2026-12-30 ETF RPS 日报",
+    "url": "reports/2026-12-30.html?v=trend-decision",
     "summary": {
       "mainlines": [
-        "医药",
         "红利",
-        "消费"
+        "医药",
+        "酒"
       ],
       "action": "持有为主",
       "position": 90,
       "risk": "低",
       "topName": "港股医疗ETF",
-      "topStreak": 7,
+      "topStreak": 8,
       "shortTermMainlines": [
-        "非银金融",
-        "银行",
-        "红利"
+        "红利",
+        "石油",
+        "银行"
       ],
       "shortTermMainlineDetails": [
         {
-          "theme": "非银金融",
-          "name": "金融ETF",
-          "code": "510230",
-          "rps3": 98.9,
-          "rps5": 97.8,
+          "theme": "红利",
+          "name": "恒生红利低波ETF",
+          "code": "159545",
+          "rps3": 100.0,
+          "rps5": 99.4,
+          "rps10": 95.5
+        },
+        {
+          "theme": "石油",
+          "name": "石油ETF",
+          "code": "561360",
+          "rps3": 98.3,
+          "rps5": 92.1,
           "rps10": 91.0
         },
         {
           "theme": "银行",
           "name": "银行ETF",
           "code": "512800",
-          "rps3": 98.3,
-          "rps5": 99.4,
-          "rps10": 93.3
-        },
-        {
-          "theme": "红利",
-          "name": "恒生红利低波ETF",
-          "code": "159545",
-          "rps3": 97.2,
-          "rps5": 97.2,
-          "rps10": 91.6
+          "rps3": 97.8,
+          "rps5": 98.9,
+          "rps10": 93.8
         }
       ],
       "weeklyChanges": [
-        "主线延续"
+        "↑ 酒",
+        "↓ 消费"
       ],
       "weeklyRule": "对比上一个交易日的主线前三方向",
       "mainlineRule": "中期主线按 RPS 20 前 12 的主题聚合",
@@ -56,6 +57,11 @@
     }
   },
   "history": [
+    {
+      "date": "2026-12-30",
+      "title": "2026-12-30 ETF RPS 日报",
+      "url": "reports/2026-12-30.html?v=trend-decision"
+    },
     {
       "date": "2026-12-29",
       "title": "2026-12-29 ETF RPS 日报",
